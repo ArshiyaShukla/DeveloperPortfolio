@@ -1,0 +1,20 @@
+==========================================
+Name: Arshiya Shukla
+Roll Number: 2601730242
+Date: Thu Dec  3 16:46:14 UTC 2026
+==========================================
+
+CPU Information:
+Model name:                              12th Gen Intel(R) Core(TM) i5-1235U
+Core(s) per socket:                      6
+
+Memory Information:
+Total Memory: 3.7Gi
+Used Memory: 427Mi
+
+Top 3 Processes by CPU Usage:
+arshiya     1132  100  0.1   7160  4396 pts/0    R+   16:46   0:00 ps aux --no-headers
+arshiya     1124 10.0  0.0   6268  3732 pts/0    S+   16:46   0:00 -bash
+systemd+      90  0.0  0.3  22416 14488 ?        Ss   16:05   0:00 /usr/lib/systemd/systemd-resolved
+
+Report generated successfully.
