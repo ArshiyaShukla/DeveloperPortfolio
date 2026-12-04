@@ -4,19 +4,30 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Arshiya Shukla's developer portfolio, learning journey and cybersecurity interests.">
   <title>Arshiya Shukla | Developer Portfolio</title>
+
   <style>
     :root {
       --plum: #340417;
+      --deep-plum: #220210;
       --lavender: #c9b6e4;
       --ivory: #fffaf2;
       --peach: #f2b9a5;
       --ink: #271b24;
+      --muted: #746773;
+      --white: #ffffff;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-    html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
       font-family: Arial, sans-serif;
@@ -26,9 +37,9 @@
     }
 
     header {
-      background: var(--plum);
+      background: var(--deep-plum);
       color: var(--ivory);
-      padding: 22px 8%;
+      padding: 20px 9%;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -36,9 +47,16 @@
       gap: 15px;
     }
 
-    header h2 { color: var(--peach); }
+    header h2 {
+      color: var(--peach);
+      letter-spacing: 1px;
+    }
 
-    nav { display: flex; gap: 22px; flex-wrap: wrap; }
+    nav {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
 
     nav a {
       color: var(--ivory);
@@ -46,46 +64,57 @@
       font-size: 14px;
     }
 
-    nav a:hover { color: var(--peach); }
+    nav a:hover {
+      color: var(--peach);
+    }
 
     .hero {
-      min-height: 440px;
-      padding: 100px 10%;
-      background: linear-gradient(120deg, #340417, #63304d);
+      min-height: 470px;
+      padding: 110px 10%;
+      background: linear-gradient(120deg, #220210, #63304d);
       color: var(--ivory);
     }
 
-    .hero .intro {
+    .intro {
       color: var(--peach);
+      font-size: 13px;
       font-weight: bold;
       letter-spacing: 2px;
     }
 
     .hero h1 {
-      font-size: clamp(38px, 6vw, 64px);
+      font-size: clamp(38px, 6vw, 66px);
       line-height: 1.2;
-      margin: 15px 0;
+      margin: 18px 0;
     }
 
-    .hero h1 span { color: var(--lavender); }
+    .hero h1 span {
+      color: var(--lavender);
+    }
 
-    .hero p {
-      max-width: 620px;
+    .hero-description {
+      max-width: 650px;
       color: #f4e9ef;
-      margin-bottom: 28px;
+      margin-bottom: 30px;
     }
 
     .btn {
       display: inline-block;
       background: var(--peach);
       color: var(--plum);
-      padding: 11px 22px;
+      padding: 12px 24px;
       border-radius: 6px;
       text-decoration: none;
       font-weight: bold;
     }
 
-    section { padding: 70px 10%; }
+    .btn:hover {
+      background: var(--lavender);
+    }
+
+    section {
+      padding: 75px 10%;
+    }
 
     .section-title {
       color: var(--plum);
@@ -93,114 +122,186 @@
       margin-bottom: 25px;
     }
 
-    .about { max-width: 850px; }
+    .about-text {
+      max-width: 850px;
+      color: var(--muted);
+    }
 
     .skills {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 13px;
     }
 
     .skills span {
       background: #eee5f5;
       color: var(--plum);
-      padding: 10px 17px;
-      border-radius: 20px;
+      padding: 10px 18px;
+      border-radius: 25px;
+      font-size: 14px;
       font-weight: bold;
     }
 
-    .projects {
+    .cybersecurity {
       background: #f3edf5;
     }
 
+    .interest-grid,
     .project-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 20px;
     }
 
+    .interest-card,
     .project {
-      background: white;
-      padding: 24px;
+      background: var(--white);
+      padding: 25px;
       border-radius: 10px;
       border-top: 4px solid var(--peach);
     }
 
+    .interest-card h3,
     .project h3 {
       color: var(--plum);
-      margin-bottom: 10px;
+      margin-bottom: 12px;
+    }
+
+    .interest-card p,
+    .project p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .projects {
+      background: var(--ivory);
     }
 
     .project a {
       display: inline-block;
-      margin-top: 12px;
+      margin-top: 15px;
       color: #71375d;
       font-weight: bold;
+      text-decoration: none;
     }
 
-    .contact { text-align: center; }
+    .project a:hover {
+      text-decoration: underline;
+    }
 
-    .contact a {
+    .roadmap {
+      background: #f3edf5;
+    }
+
+    .roadmap-content {
+      max-width: 750px;
+    }
+
+    .roadmap-content p {
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      color: var(--muted);
+    }
+
+    .contact-links {
+      margin-top: 20px;
+    }
+
+    .contact-links a {
+      display: inline-block;
+      margin: 8px 14px;
       color: var(--plum);
       font-weight: bold;
-      margin: 8px 12px;
+      text-decoration: none;
+    }
+
+    .contact-links a:hover {
+      color: #9b587e;
     }
 
     footer {
-      background: var(--plum);
+      background: var(--deep-plum);
       color: var(--ivory);
       text-align: center;
-      padding: 20px;
+      padding: 22px;
       font-size: 14px;
     }
 
     @media (max-width: 600px) {
-      header { justify-content: center; }
-      nav { justify-content: center; }
-      .hero { padding: 75px 8%; }
-      section { padding: 55px 8%; }
+      header {
+        justify-content: center;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 14px;
+      }
+
+      .hero {
+        padding: 80px 8%;
+      }
+
+      section {
+        padding: 55px 8%;
+      }
     }
   </style>
 </head>
+
 <body>
 
   <header>
     <h2>Arshiya.</h2>
+
     <nav>
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
+      <a href="#interests">Cybersecurity</a>
       <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main>
+
     <div class="hero">
       <p class="intro">B.TECH CSE (AI & ML) STUDENT</p>
+
       <h1>Hi, I'm <span>Arshiya Shukla.</span></h1>
-      <p>
-        A computer science student exploring programming, web development,
-        Linux and artificial intelligence. Learning by building, experimenting
-        and solving problems.
+
+      <p class="hero-description">
+        A computer science student interested in Cybersecurity,
+        networking and programming. Currently building my technical
+        foundation while exploring the intersection of AI and digital security.
       </p>
+
       <a class="btn" href="#projects">Explore My Work</a>
     </div>
 
     <section id="about">
       <h2 class="section-title">About Me</h2>
-      <div class="about">
-        <p>
-          I'm pursuing B.Tech in Computer Science and Engineering
-          (Artificial Intelligence and Machine Learning) at K.R. Mangalam
-          University. I'm currently building my foundation in programming,
-          software tools and computer science concepts. I enjoy learning
-          through practical projects and continuously improving my skills.
-        </p>
-      </div>
+
+      <p class="about-text">
+        I'm pursuing B.Tech in Computer Science and Engineering
+        (Artificial Intelligence and Machine Learning) at K.R. Mangalam
+        University. My long-term career interest lies in Cybersecurity.
+        I'm particularly interested in network security, ethical hacking
+        and digital defence. I'm currently strengthening my programming,
+        Linux and networking foundations while exploring how AI and
+        Machine Learning can contribute to safer digital systems.
+      </p>
     </section>
 
     <section id="skills">
       <h2 class="section-title">Technical Skills</h2>
+
       <div class="skills">
         <span>Python</span>
         <span>HTML</span>
@@ -214,39 +315,108 @@
       </div>
     </section>
 
+    <section id="interests" class="cybersecurity">
+      <h2 class="section-title">Cybersecurity Interests</h2>
+
+      <div class="interest-grid">
+
+        <div class="interest-card">
+          <h3>Network Security</h3>
+          <p>
+            Understanding computer networks, communication protocols
+            and ways to protect network systems.
+          </p>
+        </div>
+
+        <div class="interest-card">
+          <h3>Ethical Hacking</h3>
+          <p>
+            Exploring authorised security testing, identifying
+            vulnerabilities and understanding system security.
+          </p>
+        </div>
+
+        <div class="interest-card">
+          <h3>Digital Forensics</h3>
+          <p>
+            Learning how digital evidence can be examined and
+            analysed during security investigations.
+          </p>
+        </div>
+
+        <div class="interest-card">
+          <h3>AI in Cybersecurity</h3>
+          <p>
+            Exploring how machine learning can help identify unusual
+            network activity and support threat detection.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
     <section id="projects" class="projects">
-      <h2 class="section-title">My Work & Learning</h2>
+      <h2 class="section-title">Projects & Work</h2>
+
       <div class="project-grid">
+
         <div class="project">
           <h3>Developer Portfolio</h3>
-          <p>A collection of my programming practice, Linux work,
-          shell scripts and API exercises.</p>
-          <a href="https://github.com/ArshiyaShukla/DeveloperPortfolio" target="_blank">View Repository →</a>
+          <p>
+            A collection of my programming practice, Linux work,
+            shell scripts and API exercises.
+          </p>
+          <a href="https://github.com/ArshiyaShukla/DeveloperPortfolio"
+             target="_blank" rel="noopener noreferrer">
+            View Repository →
+          </a>
         </div>
 
         <div class="project">
           <h3>Smart Parking Management System</h3>
-          <p>An Arduino-based project exploring automated parking
-          slot detection and management.</p>
+          <p>
+            An Arduino-based project exploring automated parking
+            slot detection and management using sensors and a servo motor.
+          </p>
         </div>
 
-        <div class="project">
-          <h3>Learning Roadmap</h3>
-          <p>My semester-wise learning goals, planned skills
-          and future AI/ML interests.</p>
-          <a href="Portfolio/LEARNING_ROADMAP.md">View Roadmap →</a>
-        </div>
+      </div>
+    </section>
+
+    <section id="roadmap" class="roadmap">
+      <div class="roadmap-content">
+        <h2 class="section-title">My Learning Journey</h2>
+
+        <p>
+          I'm continuously developing my computer science foundation
+          and working towards my long-term goal of specialising in
+          Cybersecurity.
+        </p>
+
+        <a class="btn" href="Portfolio/LEARNING_ROADMAP.md">
+          View Learning Roadmap
+        </a>
       </div>
     </section>
 
     <section id="contact" class="contact">
       <h2 class="section-title">Let's Connect</h2>
-      <p>Find me and explore my work online.</p>
-      <p>
-        <a href="https://github.com/ArshiyaShukla" target="_blank">GitHub</a>
-        <a href="https://www.linkedin.com/in/arshiya-shukla-101600432/" target="_blank">LinkedIn</a>
-      </p>
+
+      <p>Explore my work and follow my learning journey.</p>
+
+      <div class="contact-links">
+        <a href="https://github.com/ArshiyaShukla"
+           target="_blank" rel="noopener noreferrer">
+          GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/arshiya-shukla-101600432/"
+           target="_blank" rel="noopener noreferrer">
+          LinkedIn
+        </a>
+      </div>
     </section>
+
   </main>
 
   <footer>
