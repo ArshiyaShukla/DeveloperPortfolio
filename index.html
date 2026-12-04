@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arshiya Shukla | Developer Portfolio</title>
+  <style>
+    :root {
+      --plum: #340417;
+      --lavender: #c9b6e4;
+      --ivory: #fffaf2;
+      --peach: #f2b9a5;
+      --ink: #271b24;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--ivory);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--plum);
+      color: var(--ivory);
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    header h2 { color: var(--peach); }
+
+    nav { display: flex; gap: 22px; flex-wrap: wrap; }
+
+    nav a {
+      color: var(--ivory);
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover { color: var(--peach); }
+
+    .hero {
+      min-height: 440px;
+      padding: 100px 10%;
+      background: linear-gradient(120deg, #340417, #63304d);
+      color: var(--ivory);
+    }
+
+    .hero .intro {
+      color: var(--peach);
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 64px);
+      line-height: 1.2;
+      margin: 15px 0;
+    }
+
+    .hero h1 span { color: var(--lavender); }
+
+    .hero p {
+      max-width: 620px;
+      color: #f4e9ef;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--peach);
+      color: var(--plum);
+      padding: 11px 22px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section { padding: 70px 10%; }
+
+    .section-title {
+      color: var(--plum);
+      font-size: 30px;
+      margin-bottom: 25px;
+    }
+
+    .about { max-width: 850px; }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skills span {
+      background: #eee5f5;
+      color: var(--plum);
+      padding: 10px 17px;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+
+    .projects {
+      background: #f3edf5;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .project {
+      background: white;
+      padding: 24px;
+      border-radius: 10px;
+      border-top: 4px solid var(--peach);
+    }
+
+    .project h3 {
+      color: var(--plum);
+      margin-bottom: 10px;
+    }
+
+    .project a {
+      display: inline-block;
+      margin-top: 12px;
+      color: #71375d;
+      font-weight: bold;
+    }
+
+    .contact { text-align: center; }
+
+    .contact a {
+      color: var(--plum);
+      font-weight: bold;
+      margin: 8px 12px;
+    }
+
+    footer {
+      background: var(--plum);
+      color: var(--ivory);
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      header { justify-content: center; }
+      nav { justify-content: center; }
+      .hero { padding: 75px 8%; }
+      section { padding: 55px 8%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>Arshiya.</h2>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <p class="intro">B.TECH CSE (AI & ML) STUDENT</p>
+      <h1>Hi, I'm <span>Arshiya Shukla.</span></h1>
+      <p>
+        A computer science student exploring programming, web development,
+        Linux and artificial intelligence. Learning by building, experimenting
+        and solving problems.
+      </p>
+      <a class="btn" href="#projects">Explore My Work</a>
+    </div>
+
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+      <div class="about">
+        <p>
+          I'm pursuing B.Tech in Computer Science and Engineering
+          (Artificial Intelligence and Machine Learning) at K.R. Mangalam
+          University. I'm currently building my foundation in programming,
+          software tools and computer science concepts. I enjoy learning
+          through practical projects and continuously improving my skills.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills">
+        <span>Python</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript Basics</span>
+        <span>Linux</span>
+        <span>Git & GitHub</span>
+        <span>Bash</span>
+        <span>JSON</span>
+        <span>REST APIs</span>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <h2 class="section-title">My Work & Learning</h2>
+      <div class="project-grid">
+        <div class="project">
+          <h3>Developer Portfolio</h3>
+          <p>A collection of my programming practice, Linux work,
+          shell scripts and API exercises.</p>
+          <a href="https://github.com/ArshiyaShukla/DeveloperPortfolio" target="_blank">View Repository →</a>
+        </div>
+
+        <div class="project">
+          <h3>Smart Parking Management System</h3>
+          <p>An Arduino-based project exploring automated parking
+          slot detection and management.</p>
+        </div>
+
+        <div class="project">
+          <h3>Learning Roadmap</h3>
+          <p>My semester-wise learning goals, planned skills
+          and future AI/ML interests.</p>
+          <a href="Portfolio/LEARNING_ROADMAP.md">View Roadmap →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2 class="section-title">Let's Connect</h2>
+      <p>Find me and explore my work online.</p>
+      <p>
+        <a href="https://github.com/ArshiyaShukla" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/arshiya-shukla-101600432/" target="_blank">LinkedIn</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Arshiya Shukla | Built with HTML & CSS</p>
+  </footer>
+
+</body>
+</html>
