@@ -1,427 +1,332 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Arshiya Shukla's developer portfolio, learning journey and cybersecurity interests.">
+  <meta name="description" content="Arshiya Shukla's developer portfolio and cybersecurity learning journey.">
   <title>Arshiya Shukla | Developer Portfolio</title>
 
   <style>
     :root {
       --plum: #340417;
-      --deep-plum: #220210;
+      --deep: #220210;
       --lavender: #c9b6e4;
       --ivory: #fffaf2;
       --peach: #f2b9a5;
-      --ink: #271b24;
+      --ink: #30232c;
       --muted: #746773;
-      --white: #ffffff;
+      --light: #f3edf5;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       font-family: Arial, sans-serif;
-      background: var(--ivory);
       color: var(--ink);
-      line-height: 1.7;
+      background: var(--ivory);
+      line-height: 1.75;
+      max-width: 1000px;
+      margin: 35px auto;
+      padding: 0 25px;
     }
 
     header {
-      background: var(--deep-plum);
-      color: var(--ivory);
-      padding: 20px 9%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 15px;
-    }
-
-    header h2 {
-      color: var(--peach);
-      letter-spacing: 1px;
-    }
-
-    nav {
-      display: flex;
-      gap: 22px;
-      flex-wrap: wrap;
-    }
-
-    nav a {
-      color: var(--ivory);
-      text-decoration: none;
-      font-size: 14px;
-    }
-
-    nav a:hover {
-      color: var(--peach);
-    }
-
-    .hero {
-      min-height: 470px;
-      padding: 110px 10%;
-      background: linear-gradient(120deg, #220210, #63304d);
-      color: var(--ivory);
-    }
-
-    .intro {
-      color: var(--peach);
-      font-size: 13px;
-      font-weight: bold;
-      letter-spacing: 2px;
-    }
-
-    .hero h1 {
-      font-size: clamp(38px, 6vw, 66px);
-      line-height: 1.2;
-      margin: 18px 0;
-    }
-
-    .hero h1 span {
-      color: var(--lavender);
-    }
-
-    .hero-description {
-      max-width: 650px;
-      color: #f4e9ef;
+      border-bottom: 4px solid var(--plum);
+      padding-bottom: 25px;
       margin-bottom: 30px;
     }
 
-    .btn {
-      display: inline-block;
-      background: var(--peach);
+    h1 { color: var(--plum); font-size: 2.2rem; }
+    h2 {
       color: var(--plum);
-      padding: 12px 24px;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: bold;
+      font-size: 1.3rem;
+      margin: 38px 0 16px;
+      padding-left: 12px;
+      border-left: 5px solid var(--peach);
     }
 
-    .btn:hover {
-      background: var(--lavender);
-    }
+    h3 { color: var(--plum); margin-bottom: 8px; }
 
-    section {
-      padding: 75px 10%;
-    }
-
-    .section-title {
-      color: var(--plum);
-      font-size: 30px;
-      margin-bottom: 25px;
-    }
-
-    .about-text {
-      max-width: 850px;
-      color: var(--muted);
-    }
-
-    .skills {
+    nav {
       display: flex;
       flex-wrap: wrap;
-      gap: 13px;
+      gap: 17px;
+      margin-top: 18px;
     }
 
-    .skills span {
-      background: #eee5f5;
-      color: var(--plum);
-      padding: 10px 18px;
-      border-radius: 25px;
-      font-size: 14px;
-      font-weight: bold;
-    }
-
-    .cybersecurity {
-      background: #f3edf5;
-    }
-
-    .interest-grid,
-    .project-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-    }
-
-    .interest-card,
-    .project {
-      background: var(--white);
-      padding: 25px;
-      border-radius: 10px;
-      border-top: 4px solid var(--peach);
-    }
-
-    .interest-card h3,
-    .project h3 {
-      color: var(--plum);
-      margin-bottom: 12px;
-    }
-
-    .interest-card p,
-    .project p {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .projects {
-      background: var(--ivory);
-    }
-
-    .project a {
-      display: inline-block;
-      margin-top: 15px;
-      color: #71375d;
-      font-weight: bold;
+    nav a, a {
+      color: #75415f;
       text-decoration: none;
     }
 
-    .project a:hover {
-      text-decoration: underline;
-    }
+    a:hover { text-decoration: underline; }
 
-    .roadmap {
-      background: #f3edf5;
-    }
+    .subtitle { color: var(--muted); }
 
-    .roadmap-content {
-      max-width: 750px;
-    }
-
-    .roadmap-content p {
-      color: var(--muted);
-      margin-bottom: 22px;
-    }
-
-    .contact {
-      text-align: center;
-    }
-
-    .contact p {
-      color: var(--muted);
-    }
-
-    .contact-links {
-      margin-top: 20px;
-    }
-
-    .contact-links a {
+    .badge {
       display: inline-block;
-      margin: 8px 14px;
-      color: var(--plum);
-      font-weight: bold;
-      text-decoration: none;
+      background: var(--plum);
+      color: white;
+      padding: 5px 13px;
+      border-radius: 18px;
+      font-size: 0.82rem;
+      margin: 5px 4px 3px 0;
     }
 
-    .contact-links a:hover {
-      color: #9b587e;
+    .card {
+      border: 1px solid #e0d4df;
+      border-radius: 9px;
+      padding: 21px;
+      margin: 14px 0;
+      background: #fff;
+    }
+
+    .card p { margin: 7px 0; }
+
+    .tagline {
+      color: var(--muted);
+      margin-top: 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    th {
+      background: var(--plum);
+      color: white;
+      text-align: left;
+      padding: 11px;
+    }
+
+    td {
+      padding: 11px;
+      border-bottom: 1px solid #e5dce5;
+    }
+
+    tr:nth-child(even) td { background: var(--light); }
+
+    .status {
+      font-weight: bold;
+      color: #75415f;
+    }
+
+    .roadmap-box {
+      background: var(--light);
+      border-radius: 9px;
+      padding: 22px;
     }
 
     footer {
-      background: var(--deep-plum);
-      color: var(--ivory);
+      margin-top: 50px;
+      padding: 22px 0;
+      border-top: 1px solid #d9cbd8;
       text-align: center;
-      padding: 22px;
-      font-size: 14px;
+      color: var(--muted);
+      font-size: 0.85rem;
     }
 
     @media (max-width: 600px) {
-      header {
-        justify-content: center;
-      }
-
-      nav {
-        justify-content: center;
-        gap: 14px;
-      }
-
-      .hero {
-        padding: 80px 8%;
-      }
-
-      section {
-        padding: 55px 8%;
-      }
+      body { padding: 0 16px; }
+      h1 { font-size: 1.8rem; }
+      table { font-size: 0.85rem; }
+      td, th { padding: 8px; }
     }
   </style>
 </head>
 
 <body>
 
-  <header>
-    <h2>Arshiya.</h2>
+<header>
+  <h1>Hi, I'm Arshiya Shukla</h1>
+  <p class="subtitle">
+    B.Tech CSE (AI & ML) | K.R. Mangalam University, Gurugram
+  </p>
 
-    <nav>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#interests">Cybersecurity</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+  <p style="margin-top: 14px;">
+    <span class="badge">Python</span>
+    <span class="badge">Linux</span>
+    <span class="badge">Git & GitHub</span>
+    <span class="badge">Bash Scripting</span>
+    <span class="badge">REST APIs</span>
+    <span class="badge">HTML & CSS</span>
+    <span class="badge">Cybersecurity</span>
+  </p>
 
-  <main>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#progress">Progress</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-    <div class="hero">
-      <p class="intro">B.TECH CSE (AI & ML) STUDENT</p>
+<main>
 
-      <h1>Hi, I'm <span>Arshiya Shukla.</span></h1>
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm pursuing B.Tech in Computer Science and Engineering
+      (Artificial Intelligence and Machine Learning) at K.R. Mangalam
+      University. My primary career interest is Cybersecurity, particularly
+      network security, ethical hacking and digital defence. I am building
+      my foundation in programming, Linux and networking while exploring
+      how AI and Machine Learning can contribute to digital security.
+    </p>
+  </section>
 
-      <p class="hero-description">
-        A computer science student interested in Cybersecurity,
-        networking and programming. Currently building my technical
-        foundation while exploring the intersection of AI and digital security.
+  <section id="projects">
+    <h2>Featured Projects</h2>
+
+    <div class="card">
+      <h3>CSE103 Lab - GitHub Collaboration & API Interaction</h3>
+      <p>
+        A lab repository covering Git workflows, Linux shell scripting,
+        Markdown documentation, REST API interaction using curl and jq,
+        and debugging techniques.
       </p>
-
-      <a class="btn" href="https://github.com/ArshiyaShukla/DeveloperPortfolio/blob/main/Portfolio/LEARNING_ROADMAP.md" target="_blank" rel="noopener noreferrer">
+      <p><strong>Tech Stack:</strong> Python, Bash, Git, GitHub, curl, jq, Linux</p>
+      <a href="https://github.com/ArshiyaShukla/cse103-lab-LAB3"
+         target="_blank" rel="noopener noreferrer">
+        View CSE103 Lab Repository →
+      </a>
     </div>
 
-    <section id="about">
-      <h2 class="section-title">About Me</h2>
-
-      <p class="about-text">
-        I'm pursuing B.Tech in Computer Science and Engineering
-        (Artificial Intelligence and Machine Learning) at K.R. Mangalam
-        University. My long-term career interest lies in Cybersecurity.
-        I'm particularly interested in network security, ethical hacking
-        and digital defence. I'm currently strengthening my programming,
-        Linux and networking foundations while exploring how AI and
-        Machine Learning can contribute to safer digital systems.
+    <div class="card">
+      <h3>Developer Portfolio</h3>
+      <p>
+        A centralised collection of my lab work, Linux commands,
+        shell scripts, API exercises, learning roadmap and progress tracker.
       </p>
-    </section>
+      <p><strong>Tech Stack:</strong> Markdown, HTML, CSS, GitHub Pages</p>
+      <a href="https://github.com/ArshiyaShukla/DeveloperPortfolio"
+         target="_blank" rel="noopener noreferrer">
+        View Portfolio Repository →
+      </a>
+    </div>
 
-    <section id="skills">
-      <h2 class="section-title">Technical Skills</h2>
+    <div class="card">
+      <h3>Smart Parking Management System</h3>
+      <p>
+        An Arduino-based project exploring automated parking slot
+        detection and management using sensors and a servo motor.
+      </p>
+    </div>
+  </section>
 
-      <div class="skills">
-        <span>Python</span>
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>JavaScript Basics</span>
-        <span>Linux</span>
-        <span>Git & GitHub</span>
-        <span>Bash</span>
-        <span>JSON</span>
-        <span>REST APIs</span>
-      </div>
-    </section>
+  <section id="skills">
+    <h2>Technical Skills</h2>
 
-    <section id="interests" class="cybersecurity">
-      <h2 class="section-title">Cybersecurity Interests</h2>
+    <table>
+      <tr>
+        <th>Category</th>
+        <th>Technologies and Concepts</th>
+      </tr>
+      <tr>
+        <td>Programming</td>
+        <td>Python (Beginner), Bash / Shell Scripting</td>
+      </tr>
+      <tr>
+        <td>Web Basics</td>
+        <td>HTML, CSS, JavaScript Basics</td>
+      </tr>
+      <tr>
+        <td>Tools</td>
+        <td>Git, GitHub, VS Code, Linux Terminal, curl, jq</td>
+      </tr>
+      <tr>
+        <td>Concepts</td>
+        <td>Linux File Systems, Process Management, REST APIs, JSON, Markdown</td>
+      </tr>
+      <tr>
+        <td>Career Interests</td>
+        <td>Cybersecurity, Network Security, Ethical Hacking, AI in Security</td>
+      </tr>
+    </table>
+  </section>
 
-      <div class="interest-grid">
+  <section id="progress">
+    <h2>Certifications & Learning Progress</h2>
 
-        <div class="interest-card">
-          <h3>Network Security</h3>
-          <p>
-            Understanding computer networks, communication protocols
-            and ways to protect network systems.
-          </p>
-        </div>
+    <div class="card">
+      <h3>HackerRank</h3>
+      <p>Python practice and Basic skill certification.</p>
+      <p class="status">Status: Not started yet</p>
+      <a href="https://www.hackerrank.com/" target="_blank"
+         rel="noopener noreferrer">Visit HackerRank →</a>
+    </div>
 
-        <div class="interest-card">
-          <h3>Ethical Hacking</h3>
-          <p>
-            Exploring authorised security testing, identifying
-            vulnerabilities and understanding system security.
-          </p>
-        </div>
+    <div class="card">
+      <h3>LeetCode</h3>
+      <p>Problem-solving practice and coding challenges.</p>
+      <p class="status">Status: Not started yet</p>
+      <a href="https://leetcode.com/" target="_blank"
+         rel="noopener noreferrer">Visit LeetCode →</a>
+    </div>
 
-        <div class="interest-card">
-          <h3>Digital Forensics</h3>
-          <p>
-            Learning how digital evidence can be examined and
-            analysed during security investigations.
-          </p>
-        </div>
+    <div class="card">
+      <h3>freeCodeCamp</h3>
+      <p>Responsive Web Design learning path.</p>
+      <p class="status">Status: Not started yet</p>
+      <a href="https://www.freecodecamp.org/" target="_blank"
+         rel="noopener noreferrer">Visit freeCodeCamp →</a>
+    </div>
 
-        <div class="interest-card">
-          <h3>AI in Cybersecurity</h3>
-          <p>
-            Exploring how machine learning can help identify unusual
-            network activity and support threat detection.
-          </p>
-        </div>
+    <p>
+      My detailed coding platform tracker is available in my
+      <a href="https://github.com/ArshiyaShukla/DeveloperPortfolio/blob/main/Portfolio/PROGRESS.md">
+        Progress Tracker
+      </a>.
+    </p>
+  </section>
 
-      </div>
-    </section>
+  <section id="roadmap">
+    <h2>Learning Roadmap</h2>
 
-    <section id="projects" class="projects">
-      <h2 class="section-title">Projects & Work</h2>
-
-      <div class="project-grid">
-
-        <div class="project">
-          <h3>Developer Portfolio</h3>
-          <p>
-            A collection of my programming practice, Linux work,
-            shell scripts and API exercises.
-          </p>
-          <a href="https://github.com/ArshiyaShukla/DeveloperPortfolio"
-             target="_blank" rel="noopener noreferrer">
-            View Repository →
-          </a>
-        </div>
-
-        <div class="project">
-          <h3>Smart Parking Management System</h3>
-          <p>
-            An Arduino-based project exploring automated parking
-            slot detection and management using sensors and a servo motor.
-          </p>
-        </div>
-
-      </div>
-    </section>
-
-    <section id="roadmap" class="roadmap">
-      <div class="roadmap-content">
-        <h2 class="section-title">My Learning Journey</h2>
-
-        <p>
-          I'm continuously developing my computer science foundation
-          and working towards my long-term goal of specialising in
-          Cybersecurity.
-        </p>
-
-        <a class="btn" href="Portfolio/LEARNING_ROADMAP.md">
-          View Learning Roadmap
-        </a>
-      </div>
-    </section>
-
-    <section id="contact" class="contact">
-      <h2 class="section-title">Let's Connect</h2>
-
-      <p>Explore my work and follow my learning journey.</p>
-
-      <div class="contact-links">
-        <a href="https://github.com/ArshiyaShukla"
+    <div class="roadmap-box">
+      <p>
+        My semester-wise learning plan focuses on strengthening my
+        computer science foundation and preparing for a future
+        specialisation in Cybersecurity, alongside my AI/ML degree.
+      </p>
+      <p>
+        <a href="https://github.com/ArshiyaShukla/DeveloperPortfolio/blob/main/Portfolio/LEARNING_ROADMAP.md"
            target="_blank" rel="noopener noreferrer">
-          GitHub
+          View My Semester-wise Learning Roadmap →
         </a>
+      </p>
+    </div>
+  </section>
 
-        <a href="https://www.linkedin.com/in/arshiya-shukla-101600432/"
-           target="_blank" rel="noopener noreferrer">
-          LinkedIn
-        </a>
-      </div>
-    </section>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>
+      GitHub:
+      <a href="https://github.com/ArshiyaShukla"
+         target="_blank" rel="noopener noreferrer">
+        github.com/ArshiyaShukla
+      </a>
+    </p>
+    <p>
+      LinkedIn:
+      <a href="https://www.linkedin.com/in/arshiya-shukla-101600432/"
+         target="_blank" rel="noopener noreferrer">
+        View LinkedIn Profile
+      </a>
+    </p>
+  </section>
 
-  </main>
+</main>
 
-  <footer>
-    <p>© 2026 Arshiya Shukla | Built with HTML & CSS</p>
-  </footer>
+<footer>
+  Built with HTML & CSS | Hosted on GitHub Pages | December 2026
+</footer>
 
 </body>
 </html>
