@@ -1,7 +1,7 @@
 ==========================================
 Name: Arshiya Shukla
 Roll Number: 2601730242
-Date: Thu Dec  3 16:46:14 UTC 2026
+Date: Sat Dec  5 11:37:35 UTC 2026
 ==========================================
 
 CPU Information:
@@ -10,11 +10,11 @@ Core(s) per socket:                      6
 
 Memory Information:
 Total Memory: 3.7Gi
-Used Memory: 427Mi
+Used Memory: 422Mi
 
 Top 3 Processes by CPU Usage:
-arshiya     1132  100  0.1   7160  4396 pts/0    R+   16:46   0:00 ps aux --no-headers
-arshiya     1124 10.0  0.0   6268  3732 pts/0    S+   16:46   0:00 -bash
-systemd+      90  0.0  0.3  22416 14488 ?        Ss   16:05   0:00 /usr/lib/systemd/systemd-resolved
+arshiya      740 14.2  0.0   6268  3780 pts/0    S+   11:37   0:00 -bash
+root           1  0.3  0.4  24248 15444 ?        Ss   11:24   0:03 /sbin/init
+root         277  0.1  0.8 123460 32612 ?        Ssl  11:24   0:01 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
 
 Report generated successfully.
